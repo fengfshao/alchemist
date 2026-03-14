@@ -1,0 +1,54 @@
+{
+  "stocks": [
+    {
+      "code": "000001.SZ",
+      "name": "平安银行"
+    },
+    {
+      "code": "000002.SZ",
+      "name": "万科A"
+    },
+    {
+      "code": "600519.SH",
+      "name": "贵州茅台"
+    },
+    {
+      "code": "601318.SH",
+      "name": "中国平安"
+    },
+    {
+      "code": "000858.SZ",
+      "name": "五粮液"
+    },
+    {
+      "code": "002415.SZ",
+      "name": "海康威视"
+    },
+    {
+      "code": "300750.SZ",
+      "name": "宁德时代"
+    },
+    {
+      "code": "000333.SZ",
+      "name": "美的集团"
+    },
+    {
+      "code": "002594.SZ",
+      "name": "比亚迪"
+    },
+    {
+      "code": "600036.SH",
+      "name": "招商银行"
+    }
+  ],
+  "data_directories": {
+    "daily": "daily_data",
+    "minute": "minute_data"
+  },
+  "update_settings": {
+    "daily_update_time": "18:00",
+    "minute_update_interval": 5,
+    "retry_count": 3,
+    "retry_delay": 5
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "data_directories": {
+    "daily": "debug_sample",
+    "minute": "debug_sample/minute"
+  },
+  "stocks": [
+    {
+      "code": "000001.SZ",
+      "name": "平安银行"
+    },
+    {
+      "code": "600036.SH",
+      "name": "招商银行"
+    }
+  ]
+}

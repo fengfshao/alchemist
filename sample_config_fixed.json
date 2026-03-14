@@ -1,0 +1,108 @@
+{
+  "data_directories": {
+    "daily": "sample",
+    "minute": "sample/minute"
+  },
+  "stocks": [
+    {
+      "code": "000001.SZ",
+      "name": "平安银行",
+      "market_cap": 3000
+    },
+    {
+      "code": "600036.SH",
+      "name": "招商银行",
+      "market_cap": 8000
+    },
+    {
+      "code": "601318.SH",
+      "name": "中国平安",
+      "market_cap": 9000
+    },
+    {
+      "code": "600519.SH",
+      "name": "贵州茅台",
+      "market_cap": 22000
+    },
+    {
+      "code": "000858.SZ",
+      "name": "五粮液",
+      "market_cap": 6000
+    },
+    {
+      "code": "000333.SZ",
+      "name": "美的集团",
+      "market_cap": 4000
+    },
+    {
+      "code": "000002.SZ",
+      "name": "万科A",
+      "market_cap": 2000
+    },
+    {
+      "code": "600900.SH",
+      "name": "长江电力",
+      "market_cap": 5500
+    },
+    {
+      "code": "601988.SH",
+      "name": "中国银行",
+      "market_cap": 11000
+    },
+    {
+      "code": "601398.SH",
+      "name": "工商银行",
+      "market_cap": 18000
+    },
+    {
+      "code": "600028.SH",
+      "name": "中国石化",
+      "market_cap": 7000
+    },
+    {
+      "code": "601857.SH",
+      "name": "中国石油",
+      "market_cap": 15000
+    },
+    {
+      "code": "600030.SH",
+      "name": "中信证券",
+      "market_cap": 3000
+    },
+    {
+      "code": "600887.SH",
+      "name": "伊利股份",
+      "market_cap": 2000
+    },
+    {
+      "code": "002415.SZ",
+      "name": "海康威视",
+      "market_cap": 3000
+    },
+    {
+      "code": "300750.SZ",
+      "name": "宁德时代",
+      "market_cap": 8000
+    },
+    {
+      "code": "000651.SZ",
+      "name": "格力电器",
+      "market_cap": 2000
+    },
+    {
+      "code": "600276.SH",
+      "name": "恒瑞医药",
+      "market_cap": 3000
+    },
+    {
+      "code": "600104.SH",
+      "name": "上汽集团",
+      "market_cap": 2000
+    },
+    {
+      "code": "000725.SZ",
+      "name": "京东方A",
+      "market_cap": 1500
+    }
+  ]
+}
